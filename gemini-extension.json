@@ -1,0 +1,25 @@
+{
+  "name": "mcp-website-logo-finder",
+  "version": "1.0.4",
+  "description": "MCP server for Website Logo Finder: company logo, favicon, icons, and brand colors from a domain.",
+  "mcpServers": {
+    "mcp-website-logo-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-website-logo-finder"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
