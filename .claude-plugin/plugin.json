@@ -1,0 +1,52 @@
+{
+  "name": "mamba-website-logo-finder",
+  "displayName": "Website Logo Finder",
+  "version": "1.0.4",
+  "description": "MCP server for Website Logo Finder: company logo, favicon, icons, and brand colors from a domain.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/website-logo-finder",
+  "repository": "https://github.com/mambalabsdev/mcp-website-logo-finder",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "logo",
+    "favicon",
+    "brand-assets",
+    "company-logo",
+    "brand-colors",
+    "enrichment",
+    "clay",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/website-logo-finder",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-website-logo-finder/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-website-logo-finder": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-website-logo-finder@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
