@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find website logos",
     description:
-      "Read company websites by domain and return one row per site with the logo URL and source, inline SVG logo markup when the site draws it inline, the best square icon and its pixel size, favicon, Apple touch icon, share image, web app manifest, theme color and declared brand colors, plus every logo and icon candidate with its checked format and size.",
+      "Read company websites by domain and return one row per site with the logo URL and source, inline SVG logo markup when the site draws it inline, a dark mode logo variant when the site has one, the best square icon and its pixel size, favicon, Apple touch icon, share image, web app manifest, theme color and declared brand colors, plus every logo and icon candidate with its checked format and size.",
     annotations: {
       title: "Find website logos",
       readOnlyHint: false,

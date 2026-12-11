@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Website Logo Finder actor on Apify. A company's
 
 ## What it does
 
-Takes domains or website URLs and returns one row per site with the logo, the best square icon, favicon, Apple touch icon, share image, and declared brand colors, each image checked for format and pixel size.
+Takes domains or website URLs and returns one row per site with the logo, a dark mode logo variant when the site has one, the best square icon, favicon, Apple touch icon, share image, and declared brand colors, each image checked for format and pixel size.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
