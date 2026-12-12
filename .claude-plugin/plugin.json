@@ -1,7 +1,7 @@
 {
   "name": "mamba-website-logo-finder",
   "displayName": "Website Logo Finder",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Website Logo Finder: company logo, favicon, icons, and brand colors from a domain.",
   "author": {
     "name": "Mamba Labs",
@@ -42,7 +42,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-website-logo-finder@1.0.4"
+        "@mambalabsdev/mcp-website-logo-finder@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
